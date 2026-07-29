@@ -1,23 +1,28 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=28&duration=3000&pause=500&color=6A0DAD&center=true&vCenter=true&repeat=false&width=600&lines=Let%C3%ADcia+Brondi" alt="Nome"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=28&duration=3000&pause=500&color=6A0DAD&center=true&vCenter=true&repeat=false&width=600&lines=Let%C3%ADcia+Brondi+%E2%80%94+IFSP" alt="Nome"/>
   <p align="center">
-    <img src="https://img.shields.io/badge/-Desenvolvedora%20Full%20Stack-6A0DAD?style=flat-square"/>
-    <img src="https://img.shields.io/badge/-UI%2FUX%20Design-6A0DAD?style=flat-square"/>
-    <img src="https://img.shields.io/badge/-Dados%20%26%20IA-6A0DAD?style=flat-square"/>
+    <img src="https://img.shields.io/badge/-Perfil%20Acad%C3%AAmico-6A0DAD?style=flat-square"/>
+    <img src="https://img.shields.io/badge/-An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas-6A0DAD?style=flat-square"/>
+    <img src="https://img.shields.io/badge/-Inicia%C3%A7%C3%A3o%20Cient%C3%ADfica-6A0DAD?style=flat-square"/>
   </p>
 </div>
 
 ---
 
-### 👋 Sobre mim
+### 👋 Sobre mim (Perfil Acadêmico)
 
-Sou estudante do 4º semestre de **Análise e Desenvolvimento de Sistemas** no IFSP (com iniciação científica em andamento) e formação técnica em **Multimeios** pelo SESI. Atualmente trabalho como **desenvolvedora de intranet no Bradesco**, atuando no portal corporativo interno. Anteriormente, fui **analista de suporte na TDS Informática**, dando suporte técnico aos correspondentes bancários do Bradesco.
+Este é meu perfil dedicado exclusivamente ao **acompanhamento acadêmico, trabalhos, atividades práticas e projetos do IFSP**. 
 
-🎯 Minha paixão é criar soluções que unem **código limpo**, **engenharia de software**, **design intuitivo** e **impacto real**.
+Sou estudante do 4º semestre de **Análise e Desenvolvimento de Sistemas** (com iniciação científica em andamento) e formação técnica em **Multimeios** pelo SESI. Atualmente trabalho como **desenvolvedora de intranet no Bradesco**, atuando no portal corporativo interno. Anteriormente, fui **analista de suporte na TDS Informática**.
+
+🎯 Utilizo este espaço para organizar entregas do curso, experimentos de laboratório e códigos desenvolvidos durante as aulas.
+
+> 💼 **Procurando meus projetos pessoais, portfólio completo e atuação profissional?**  
+> Acesse meu perfil principal: **[@leticiabrondi](https://github.com/leticiabrondi)**
 
 ---
 
-### 🌟 Projetos em Destaque
+### 🌟 Projeto em Destaque
 
 > 🚀 **[RunSemester](https://github.com/leticiabrondi/RunSemester)** — *Plataforma de gestão acadêmica pessoal e iniciação científica com tema noturno e motor dinâmico de notas.*  
 > **Stack:** .NET 8 Web API • Entity Framework Core • React • TypeScript • Azure SQL Database
@@ -56,7 +61,7 @@ Sou estudante do 4º semestre de **Análise e Desenvolvimento de Sistemas** no I
 
 ---
 
-### 🛠️ Tecnologias
+### 🛠️ Tecnologias Utilizadas nas Aulas e Estudos
 
 **Front-end & UI/UX**
 
@@ -93,7 +98,7 @@ Azure • Git • Swagger/OpenAPI • Photoshop • Illustrator
 ---
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=brondileticia&theme=react-dark&bg_color=0D0D0D&color=FFFFFF&line=6A0DAD&point=FF69B4&area=true&hide_border=true&custom_title=Meus%20Commits%20no%20Tempo" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=brondileticia&theme=react-dark&bg_color=0D0D0D&color=FFFFFF&line=6A0DAD&point=FF69B4&area=true&hide_border=true&custom_title=Meus%20Commits%20Acad%C3%AAmicos" width="100%"/>
 </div>
 
 ---
@@ -101,6 +106,7 @@ Azure • Git • Swagger/OpenAPI • Photoshop • Illustrator
 ### 🤝 Vamos nos conectar?
 
 <p align="center">
+  <a href="https://github.com/leticiabrondi"><img src="https://img.shields.io/badge/Perfil_Principal-6A0DAD?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/leticiabrondi"><img src="https://img.shields.io/badge/LinkedIn-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.behance.net/leticiabrondi"><img src="https://img.shields.io/badge/Behance-6A0DAD?style=for-the-badge&logo=behance&logoColor=white"/></a>
   <a href="mailto:leticia.brondi@outlook.com"><img src="https://img.shields.io/badge/Email-6A0DAD?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/></a>
@@ -110,5 +116,5 @@ Azure • Git • Swagger/OpenAPI • Photoshop • Illustrator
 ---
 
 <div align="center">
-  <sub>Feito com 💜 por Letícia Brondi</sub>
+  <sub>🎓 Repositório Acadêmico — Letícia Brondi (IFSP)</sub>
 </div>
