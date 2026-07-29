@@ -93,7 +93,7 @@ Azure • Git • Swagger/OpenAPI • Photoshop • Illustrator
 ---
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=leticiabrondi&theme=react-dark&bg_color=0D0D0D&color=FFFFFF&line=6A0DAD&point=FF69B4&area=true&hide_border=true&custom_title=Meus%20Commits%20no%20Tempo" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=brondileticia&theme=react-dark&bg_color=0D0D0D&color=FFFFFF&line=6A0DAD&point=FF69B4&area=true&hide_border=true&custom_title=Meus%20Commits%20no%20Tempo" width="100%"/>
 </div>
 
 ---
